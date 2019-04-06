@@ -11,4 +11,15 @@
 
 2. clone the repository with `git clone [paste the rest]`
 
+## Install Docker-Compose
+
+Don't just use Ubuntu built-in `apt-get install` to install docker-compose. It is advised to follow strictly step-by-step the instructions here: https://docs.docker.com/compose/install/
+
+Make sure (if you are using Ubuntu) that you have also seen these pages in the process: 
+
+https://docs.docker.com/install/linux/docker-ce/ubuntu/
+
+https://docs.docker.com/install/linux/linux-postinstall/
+
+
 
