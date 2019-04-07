@@ -9,7 +9,7 @@
 
 [the clone image]
 
-2. clone the repository with `git clone [paste the rest]`
+2. clone the repository with `git clone [paste-the-rest]`
 
 ## Install Docker-Compose
 
@@ -20,6 +20,29 @@ Make sure (if you are using Ubuntu) that you have also seen these pages in the p
 https://docs.docker.com/install/linux/docker-ce/ubuntu/
 
 https://docs.docker.com/install/linux/linux-postinstall/
+
+## Python3 and virtual environment
+
+We will be using python3 for the project. \\
+With virtual environment, you can create a test environment and install all the dependencies here without messing up your own machine/working environment.
+
+1. install pip for python3:
+
+`sudo apt update`
+
+`sudo apt install python3-pip`
+
+2. install virtualenv
+
+`sudo python3 -m pip install virtualenv` (if not installing with sudo but with --user flag, the installation path, which might be somewhere in ` ~/.local/lib/pythonX.X/site-packages`, might not be automatically added to `PATH`, thus you will need to manually add it to `PATH` or bashrc file)
+
+You can make sure the virtualenv package is the most-up-to-date one by running this command: `pip3 install --upgrade virtualenv`
+
+3. create an virtual environment that runs python3 with command:
+
+`virtualenv -p python3 [your-environment-name]`
+
+4. start the virtual envirnment
 
 
 
