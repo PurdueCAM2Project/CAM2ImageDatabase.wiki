@@ -24,7 +24,15 @@ Make sure (if you are using Ubuntu) that you have also seen these pages in the p
 > https://docs.docker.com/install/linux/docker-ce/ubuntu/ <br>
 > https://docs.docker.com/install/linux/linux-postinstall/
 
-Then, follow the instructions in the README to start the docker container.
+## Start the docker container
+
+Then, follow instructions 1-6 in the README to start the docker container. (that is, everything before running the `test.py` script)
+
+If the minio server is not running, you can refer to the minio part which is towards the end in the `docker-compose.yml` file. Find under name `minio`, there is a `command:` that specifies the command to start minio server. You can manually run it with command:
+
+        docker-compose run [minio-command]
+
+Return back to the repository root directory.
 
 ## Python3 and virtual environment
 
