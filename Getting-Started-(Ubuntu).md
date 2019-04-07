@@ -9,11 +9,13 @@
 
 1. Go to the root page of this repository and find the button to clone the repository:
 
-[the clone image]
+   <img src="https://github.com/PurdueCAM2Project/CAM2ImageDatabase/blob/assets/clone.png"  width="300"> 
+
+   copy everything from the text box.
 
 2. clone the repository with command:
 
-        git clone [paste-the-rest]
+        git clone [what-you-just-copied]
 
 ## Install Docker-Compose
 
@@ -68,5 +70,7 @@ With virtual environment, you can create a test environment and install all the 
         
         pip3 install -r requirements.txt
 
+## Try!
 
+Continue steps in README from step 7.
 
